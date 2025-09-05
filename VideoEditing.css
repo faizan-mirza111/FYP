@@ -1,0 +1,30 @@
+.video-editing-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.video-player-container {
+  margin-top: 2rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-control {
+  margin-bottom: 1rem;
+}
+
+.progress {
+  height: 25px;
+}
+
+.progress-bar {
+  line-height: 25px;
+  font-size: 14px;
+}
+
+.alert {
+  margin-bottom: 1rem;
+} 

@@ -1,0 +1,167 @@
+.auth-bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.auth-bg-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(20, 20, 30, 0.45);
+  z-index: 1;
+}
+
+.auth-form-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* background: #fafbfc; */
+}
+
+.auth-form-card {
+  background: rgba(255,255,255,0.72);
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 22px 28px 14px 28px;
+  width: 100%;
+  max-width: 340px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  transition: background 0.25s, box-shadow 0.25s;
+}
+.auth-form-card:hover {
+  background: rgba(255,255,255,0.88);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.16), 0 0 0 4px #2563eb33;
+  border: 1.5px solid #2563eb;
+}
+
+.auth-form-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.auth-form-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.auth-form-link {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.auth-form-label {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.auth-form-input {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  margin-bottom: 18px;
+  outline: none;
+  transition: border 0.2s;
+  padding-right: 38px !important;
+}
+.auth-form-input:focus {
+  border: 1.5px solid #2563eb;
+}
+
+.auth-form-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.auth-form-btn:hover {
+  background: #1746a2;
+}
+
+.auth-form-forgot {
+  color: #b0b0b0;
+  font-size: 0.98rem;
+  text-align: center;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.auth-form-error {
+  background: #ffe5e5;
+  color: #b91c1c;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 18px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.auth-form-password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-form-password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.15s;
+}
+.auth-form-password-toggle:hover, .auth-form-password-toggle:focus {
+  background: #e5e7eb;
+}
+
+.auth-form-password-toggle svg {
+  color: #7b7b7b;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  transition: color 0.2s;
+}
+
+.auth-form-input:focus + .auth-form-password-toggle svg {
+  color: #2563eb;
+} 
